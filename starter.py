@@ -3,7 +3,7 @@ def show_intro():
     print("     MYSTERY ESCAPE GAME")
     print("==============================")
     print()
-    print("You wake up in a locked room.")
+    print("You wake up in a locked room!")
     print("You need to find a way to escape.")
     print()
 
@@ -42,7 +42,7 @@ def play_room():
 
         elif choice == "3":
             print()
-            print("The window is too high to reach.")
+            print("The window is too high to reach!")
 
         else:
             print()
