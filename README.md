@@ -4,21 +4,21 @@
 Mystery Escape Game
 
 ## 📝 Description
-Mystery Escape Game is a simple text-based adventure game developed using Python.
+Mystery Escape Game is a simple and interactive text-based adventure game developed using Python.
 
-In this game, the player wakes up in a locked room and must find a way to escape. The player needs to explore the room, find a hidden key under the table, and use it to unlock the door.
+In this game, the player wakes up in a mysterious locked room and must find a way to escape. To succeed, the player needs to explore the room, search for hidden items, discover a key under the table, and use it to unlock the door.
 
-The game runs in the terminal and allows players to interact with different objects by choosing options from a menu.
+The game runs in the terminal and allows players to interact with different objects through a simple menu and keyboard input.
 
 ## ✨ Features
-- Check the locked door.
-- Search under the table to find a small key.
-- Look at the window.
-- Check the inventory.
-- Collect items during the game.
-- Escape by finding the key and unlocking the door.
-- Interactive menu with keyboard input.
-- Handle invalid choices.
+-🚪Check the locked door.
+- 🔑 Search under the table to find a hidden key.
+- 🪟 Look through the window.
+- 🎒 Check the inventory.
+- 📦 Collect items during the game.
+- 🔓 Unlock the door and escape.
+- 🎮 Interactive menu with keyboard input.
+- ⚠️ Handle invalid player choices.
 
 ## 🚀 How to Run
 
