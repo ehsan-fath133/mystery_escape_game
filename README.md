@@ -19,7 +19,8 @@ The game runs in the terminal and allows players to interact with different obje
 - Escape by finding the key and unlocking the door.
 - Interactive menu with keyboard input.
 - Handle invalid choices.
-
+- Earn points by finding the key and escaping the room.
+- View your final score at the end of the game.
 ## 🚀 How to Run
 
 ### Requirements
